@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Your Order | NOIRÉ</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="track-page">
+
+    <header class="track-header">
+        <a href="index.html" class="track-logo">NOIRÉ<span>.</span></a>
+        <a href="index.html" class="track-back">← Back to store</a>
+    </header>
+
+    <main class="track-container">
+
+        <section class="track-intro">
+            <span>NOIRÉ ORDER SERVICES</span>
+            <h1>Your order,<br><em>your journey.</em></h1>
+            <p>Stay updated. Find out exactly where your order stands.</p>
+        </section>
+
+        <section class="track-search-card">
+
+            <div class="track-icon">◇</div>
+
+            <h2>Track your order</h2>
+            <p>Enter the order reference you received after placing your order.</p>
+
+            <form id="trackForm">
+                <label for="orderReference">ORDER REFERENCE</label>
+
+                <div class="track-input-wrapper">
+                    <input type="text" id="orderReference" placeholder="e.g. NR-12345678" required>
+
+                    <button type="submit">TRACK →</button>
+                </div>
+            </form>
+
+            <div id="trackResult" class="track-result" hidden></div>
+
+        </section>
+
+        <section class="track-help">
+            <p>NEED ASSISTANCE?</p>
+            <span>Contact NOIRÉ for help with your order.</span>
+        </section>
+
+    </main>
+
+    <footer class="track-footer">
+        <a href="index.html">NOIRÉ<span>.</span></a>
+        <p>Fashion. Defined.</p>
+    </footer>
+
+    <script src="js/track-order.js"></script>
+
+</body>
+
+</html>

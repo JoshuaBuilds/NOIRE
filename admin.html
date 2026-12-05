@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOIRÉ | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">NOIRÉ<span>.</span></a>
+        <span class="admin-label">STORE MANAGEMENT</span>
+        <a href="index.html" class="cart-button">VIEW STORE ↗</a>
+    </header>
+
+    <main class="admin-container">
+
+        <div class="admin-heading">
+            <div>
+                <span class="eyebrow">STORE MANAGEMENT</span>
+                <h1>Dashboard<span>.</span></h1>
+                <p>Manage your products and inventory.</p>
+            </div>
+        </div>
+
+        <section class="admin-stats">
+            <div class="admin-stat">
+                <span>TOTAL PRODUCTS</span>
+                <h2 id="totalProducts">0</h2>
+            </div>
+
+            <div class="admin-stat">
+                <span>IN-STOCK PRODUCTS</span>
+                <h2 id="inStockProducts">0</h2>
+            </div>
+
+            <div class="admin-stat">
+                <span>LOW STOCK</span>
+                <h2 id="lowStockProducts">0</h2>
+            </div>
+
+            <div class="admin-stat">
+                <span>OUT OF STOCK</span>
+                <h2 id="outStockProducts">0</h2>
+            </div>
+        </section>
+
+        <section class="admin-editor">
+            <div class="admin-section-heading">
+                <div>
+                    <span class="eyebrow">PRODUCT MANAGEMENT</span>
+                    <h2 id="formHeading">Add a new product</h2>
+                </div>
+            </div>
+
+            <form id="productForm" class="admin-form">
+
+                <input type="hidden" id="editId">
+
+                <div class="admin-form-grid">
+
+                    <div class="admin-field">
+                        <label>Product name</label>
+                        <input id="productName" type="text" placeholder="Enter product name" required>
+                    </div>
+
+                    <div class="admin-field">
+                        <label>Price (₦)</label>
+                        <input id="productPrice" type="number" min="1" placeholder="45000" required>
+                    </div>
+
+                    <div class="admin-field">
+                        <label>Category</label>
+                        <select id="productCategory" required>
+                            <option value="">Select category</option>
+                            <option value="Men">Men</option>
+                            <option value="Women">Women</option>
+                            <option value="Shoes">Shoes</option>
+                            <option value="Accessories">Accessories</option>
+                        </select>
+                    </div>
+
+                    <div class="admin-field">
+                        <label>Stock quantity</label>
+                        <input id="productStock" type="number" min="0" value="10" required>
+                    </div>
+
+                    <div class="admin-field full-field">
+                        <label>Main product image URL</label>
+                        <input id="productImage" type="url" placeholder="https://example.com/image.jpg" required>
+                    </div>
+
+                    <div class="admin-field full-field">
+                        <label>Second image URL (optional)</label>
+                        <input id="secondImage" type="url" placeholder="https://example.com/second-image.jpg">
+                    </div>
+
+                    <div class="admin-field full-field">
+                        <label>Description</label>
+                        <textarea id="productDescription" rows="4" placeholder="Describe your product..."
+                            required></textarea>
+                    </div>
+
+                    <div class="admin-field">
+                        <label>Available sizes (comma separated)</label>
+                        <input id="productSizes" type="text" placeholder="S, M, L, XL" required>
+                    </div>
+
+                    <div class="admin-field">
+                        <label>Available colours (comma separated)</label>
+                        <input id="productColors" type="text" placeholder="Black, White, Brown" required>
+                    </div>
+
+                    <div class="admin-field">
+                        <label>Product label</label>
+                        <select id="productTag">
+                            <option>NEW</option>
+                            <option>BESTSELLER</option>
+                            <option>POPULAR</option>
+                            <option>EXCLUSIVE</option>
+                            <option>TRENDING</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="admin-form-actions">
+                    <button type="submit" class="primary-btn" id="saveProduct">
+                        SAVE PRODUCT ↗
+                    </button>
+
+                    <button type="button" class="cancel-edit" id="cancelEdit">
+                        CANCEL
+                    </button>
+                </div>
+
+            </form>
+        </section>
+
+        <section class="admin-products">
+            <div class="admin-section-heading">
+                <div>
+                    <span class="eyebrow">YOUR CATALOGUE</span>
+                    <h2>Manage products<span>.</span></h2>
+                </div>
+                <input type="search" id="adminSearch" placeholder="Search products...">
+            </div>
+
+            <div class="admin-table-wrap">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>PRODUCT</th>
+                            <th>PRICE</th>
+                            <th>CATEGORY</th>
+                            <th>STOCK</th>
+                            <th>ACTIONS</th>
+                        </tr>
+                    </thead>
+                    <tbody id="adminProductList"></tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="adminToast" class="toast"></div>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">NOIRÉ<span>.</span></a>
+        <p>Admin workspace · NOIRÉ</p>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/admin.js"></script>
+
+</body>
+
+</html>

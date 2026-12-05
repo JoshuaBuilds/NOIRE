@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover premium fashion at NOIRÉ.">
+    <title>NOIRÉ — Define Your Style</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="announcement">
+        <p>NEW COLLECTION 2026 — DISCOVER YOUR STYLE</p>
+    </div>
+
+    <header class="header">
+        <a href="#" class="logo">NOIRÉ<span>.</span></a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#collections">Collections</a>
+            <a href="wishlist.html">Wishlist ♡</a>
+            <a href="track-order.html">Track Order</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+            <button class="cart-button" id="cartToggle">
+                Bag <span class="bag-count" id="cartCount">0</span>
+            </button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+        </div>
+    </header>
+
+    <div class="search-panel" id="searchPanel">
+        <input type="search" id="searchInput" placeholder="Search your favourite pieces...">
+        <button id="closeSearch">✕</button>
+    </div>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow reveal">THE ART OF DRESSING WELL</span>
+
+                <h1 class="reveal">
+                    Style is<br>
+                    <span>your statement.</span>
+                </h1>
+
+                <p class="hero-description reveal">
+                    Discover pieces that speak before you do.
+                    Carefully selected fashion for those who define their own rules.
+                </p>
+
+                <a href="#shop" class="primary-btn reveal">
+                    EXPLORE COLLECTION <span>↗</span>
+                </a>
+
+                <div class="hero-bottom reveal">
+                    <span>01 — 03</span>
+                    <span>NEW SEASON / NEW ENERGY</span>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1200"
+                    alt="Premium fashion editorial">
+                <div class="image-label">THE NEW STANDARD.</div>
+            </div>
+
+            <div class="hero-watermark">NOIRÉ</div>
+        </section>
+
+        <section class="categories" id="collections">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">EXPLORE OUR WORLD</span>
+                    <h2>Shop by category<span>.</span></h2>
+                </div>
+            </div>
+
+            <div class="category-grid">
+                <button class="category-card" data-category="Men">
+                    <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=700" alt="Men's fashion">
+                    <span>MEN'S COLLECTION ↗</span>
+                </button>
+
+                <button class="category-card" data-category="Women">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700" alt="Women's fashion">
+                    <span>WOMEN'S COLLECTION ↗</span>
+                </button>
+
+                <button class="category-card" data-category="Shoes">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700" alt="Shoes">
+                    <span>FOOTWEAR ↗</span>
+                </button>
+
+                <button class="category-card" data-category="Accessories">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700" alt="Accessories">
+                    <span>ACCESSORIES ↗</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="shop-section" id="shop">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">HANDPICKED FOR YOU</span>
+                    <h2>The latest pieces<span>.</span></h2>
+                </div>
+                <p>Find your next favourite look.</p>
+            </div>
+
+            <div class="shop-controls">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="All">All</button>
+                    <button class="filter-btn" data-filter="Men">Men</button>
+                    <button class="filter-btn" data-filter="Women">Women</button>
+                    <button class="filter-btn" data-filter="Shoes">Shoes</button>
+                    <button class="filter-btn" data-filter="Accessories">Accessories</button>
+                </div>
+
+                <select id="sortSelect" aria-label="Sort products">
+                    <option value="default">Featured</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                </select>
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+        </section>
+
+        <section class="promo-section" id="about">
+            <div class="promo-image">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=1200" alt="Fashion collection">
+            </div>
+            <div class="promo-content">
+                <span class="eyebrow">MORE THAN FASHION</span>
+                <h2>Wear confidence.<br>Own your identity.</h2>
+                <p>
+                    Fashion is not about following every trend.
+                    It's about finding what represents you.
+                </p>
+                <a href="#shop" class="primary-btn">DISCOVER NOIRÉ ↗</a>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <span class="eyebrow">STAY IN THE LOOP</span>
+            <h2>Never miss a moment<span>.</span></h2>
+            <p>Be the first to discover new arrivals and collections.</p>
+            <form id="newsletterForm">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">SUBSCRIBE ↗</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="#" class="logo">NOIRÉ<span>.</span></a>
+        <p>Define your style. Own your identity.</p>
+        <span>© 2026 NOIRÉ. ALL RIGHTS RESERVED.</span>
+    </footer>
+
+    <!-- Cart overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h2>Your Bag <span id="drawerCount">(0)</span></h2>
+            <button id="closeCart" aria-label="Close cart">✕</button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer">
+            <div class="subtotal">
+                <span>Subtotal</span>
+                <strong id="cartTotal">₦0</strong>
+            </div>
+            <p>Delivery fees will be confirmed on WhatsApp.</p>
+            <button class="checkout-btn" id="checkoutBtn">
+                CHECKOUT VIA WHATSAPP ↗
+            </button>
+        </div>
+    </aside>
+
+    <div class="toast" id="toast"></div>
+
+    <button id="backToTop" aria-label="Back to top">↑</button>
+
+    <script src="js/products.js"></script>
+    <script src="js/store.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

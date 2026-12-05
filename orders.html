@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Management | NOIRÉ</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="admin-page">
+
+    <aside class="admin-sidebar">
+        <a href="index.html" class="admin-logo">NOIRÉ<span>.</span></a>
+
+        <p class="sidebar-label">MAIN MENU</p>
+
+        <nav class="admin-nav">
+            <a href="admin.html">▦ &nbsp; Dashboard</a>
+            <a href="admin.html">◇ &nbsp; Products</a>
+            <a href="orders.html" class="active">▤ &nbsp; Orders</a>
+            <a href="index.html">↗ &nbsp; View Store</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <span>NOIRÉ MANAGEMENT</span>
+            <p>Fashion. Defined.</p>
+        </div>
+    </aside>
+
+    <main class="admin-main orders-main">
+
+        <header class="admin-topbar">
+            <div>
+                <span class="admin-breadcrumb">MANAGEMENT / ORDERS</span>
+                <h1>Order Management</h1>
+            </div>
+
+            <a href="index.html" class="view-store-btn">VIEW STORE ↗</a>
+        </header>
+
+        <section class="orders-welcome">
+            <div>
+                <span class="admin-eyebrow">CUSTOMER ACTIVITY</span>
+                <h2>Manage your <em>orders.</em></h2>
+                <p>Keep track of customer purchases and fulfilment.</p>
+            </div>
+
+            <div class="orders-date" id="ordersDate"></div>
+        </section>
+
+        <section class="order-statistics">
+
+            <div class="order-stat-card">
+                <span>TOTAL ORDERS</span>
+                <strong id="totalOrders">0</strong>
+                <small>All recorded orders</small>
+            </div>
+
+            <div class="order-stat-card">
+                <span>PENDING</span>
+                <strong id="pendingOrders">0</strong>
+                <small>Awaiting confirmation</small>
+            </div>
+
+            <div class="order-stat-card">
+                <span>PROCESSING</span>
+                <strong id="processingOrders">0</strong>
+                <small>Being prepared</small>
+            </div>
+
+            <div class="order-stat-card">
+                <span>COMPLETED</span>
+                <strong id="completedOrders">0</strong>
+                <small>Successfully delivered</small>
+            </div>
+
+        </section>
+
+        <section class="orders-panel">
+
+            <div class="orders-panel-heading">
+                <div>
+                    <span class="admin-eyebrow">STORE ACTIVITY</span>
+                    <h2>Recent orders</h2>
+                </div>
+
+                <button id="refreshOrders" class="refresh-orders-btn">
+                    ↻ Refresh
+                </button>
+            </div>
+
+            <div class="orders-toolbar">
+                <input type="search" id="orderSearch" placeholder="Search by customer or order reference...">
+
+                <select id="orderFilter">
+                    <option value="all">All orders</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Confirmed">Confirmed</option>
+                    <option value="Processing">Processing</option>
+                    <option value="Shipped">Shipped</option>
+                    <option value="Delivered">Delivered</option>
+                    <option value="Cancelled">Cancelled</option>
+                </select>
+            </div>
+
+            <div class="orders-table-wrapper">
+                <table class="orders-table">
+                    <thead>
+                        <tr>
+                            <th>ORDER ID</th>
+                            <th>CUSTOMER</th>
+                            <th>DATE</th>
+                            <th>AMOUNT</th>
+                            <th>STATUS</th>
+                            <th>ACTION</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="ordersTableBody">
+                        <tr>
+                            <td colspan="6" class="orders-loading">
+                                Loading orders...
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="ordersEmpty" class="orders-empty" hidden>
+                <div>◇</div>
+                <h3>No orders found</h3>
+                <p>Customer orders will appear here when they are placed.</p>
+            </div>
+
+        </section>
+
+        <footer class="admin-footer">
+            <span>NOIRÉ ADMINISTRATION</span>
+            <span>ORDER MANAGEMENT SYSTEM</span>
+        </footer>
+
+    </main>
+
+    <!-- ORDER DETAILS MODAL -->
+
+    <div class="order-modal" id="orderModal">
+        <div class="order-modal-content">
+
+            <button class="close-order-modal" id="closeOrderModal">×</button>
+
+            <span class="admin-eyebrow">ORDER INFORMATION</span>
+            <h2>Order details</h2>
+
+            <div id="orderDetailsContent"></div>
+
+        </div>
+    </div>
+
+    <div id="adminToast" class="admin-toast"></div>
+
+    <script src="js/products.js"></script>
+    <script src="js/orders.js"></script>
+
+</body>
+
+</html>
